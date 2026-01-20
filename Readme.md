@@ -1,2 +1,2 @@
 # this is yash project mainly backend project 
-# will upload the updated readme after some time 
+# will upload the updated readme after some time this time i need to learn the backend
